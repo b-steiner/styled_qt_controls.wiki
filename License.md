@@ -1,7 +1,9 @@
 # License
 
-Copyright (C) 2016 Bernhard Steiner
+Copyright (C) 2016 Bernhard Steiner<br />
 Contact: sqtc.dev@gmail.com
+
+***
 
 This product is licensed under the GNU General Public License version 3. The license is as published by the Free Software Foundation published at https://www.gnu.org/licenses/gpl-3.0.html.
 
