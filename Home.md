@@ -4,6 +4,11 @@
 Library with gray/orange styled qt controls.
 This library supports a number of stylings for qt controls and provides several new controls. This library requires qt-5.7.
 
+# Sample App
+Download: [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/sqtc_sample.zip]]
+
+# Content
+
 ## Styled windows and messageboxes (customized titlebar, including menus in the titlebar)
 [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/window.png]]
 [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/messagebox.png]]
@@ -22,9 +27,6 @@ This library supports a number of stylings for qt controls and provides several 
 
 ## A path display widget
 [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/path_widget.png]]
-
-## Sample app which shows all controls and styles
-[[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/sample_app.png]]
 
 ## Numeric lineedit (can be altered by a drag operation)
 
