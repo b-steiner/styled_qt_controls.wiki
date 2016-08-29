@@ -2,7 +2,7 @@
 (C) 2016 Bernhard Steiner [[License]]
 
 Library with gray/orange styled qt controls.
-This library supports a number of stylings for qt controls and provides several new controls.
+This library supports a number of stylings for qt controls and provides several new controls. This library requires qt-5.7.
 
 ## Styled windows and messageboxes (customized titlebar, including menus in the titlebar)
 [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/window.png]]
