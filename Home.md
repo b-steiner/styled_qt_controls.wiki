@@ -2,7 +2,7 @@
 (C) 2016 Bernhard Steiner [[License]]
 
 Library with gray/orange styled qt controls.
-This library supports a number of stylings for qt controls and provides several new controls. This library requires qt-5.7.
+This library supports a number of stylings for qt controls and provides several new controls. This library requires qt-5.8.
 
 # Sample App
 Download: [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/sqtc_sample.zip]]
@@ -33,3 +33,6 @@ Download: [[https://github.com/b-steiner/styled_qt_controls/blob/master/doc/web/
 # Limitations
 
 * Currently only windows is supported
+
+## History
+**April 3rd 2017**: Library updated to qt5.8 and VisualStudio 2017. Visual Studio 2013/15 are still supported, together with qt5.6 in the new qt5_6_vs2013 branch.
